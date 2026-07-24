@@ -6,7 +6,7 @@ spring:
     name: ingestion-service
 
   datasource:
-    url: jdbc:mysql://localhost:${MYSQL_PORT:3306}/${MYSQL_DATABASE:ingestion_db}?createDatabaseIfNotExist=true
+    url: jdbc:mysql://localhost:${MYSQL_PORT:3306}/${MYSQL_DATABASE:ingestion_db}
     username: ${MYSQL_USER:payreconcile}
     password: ${MYSQL_PASSWORD:payreconcile}
     driver-class-name: com.mysql.cj.jdbc.Driver
@@ -18,12 +18,13 @@ spring:
     properties:
       hibernate:
         format_sql: true
+    open-in-view: false
 
   rabbitmq:
     host: localhost
     port: ${RABBITMQ_PORT:5672}
-    username: ${RABBITMQ_USER:payreconcile}
-    password: ${RABBITMQ_PASSWORD:payreconcile}
+    username: ${RABBITMQ_USER:guest}
+    password: ${RABBITMQ_PASSWORD:guest}
 
 management:
   endpoints:
