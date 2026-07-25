@@ -106,5 +106,3 @@ docker compose up -d
 O serviço sobe na porta `8081`. O painel do RabbitMQ fica disponível em `http://localhost:15672`, onde dá para acompanhar as mensagens chegando na fila de conciliação em tempo real.
 
 ---
-
-**Autor:** Rafael Silva — [GitHub](https://github.com/dev-rafaelsilva) · [LinkedIn](https://linkedin.com/in/dev-rafaelsilva)
